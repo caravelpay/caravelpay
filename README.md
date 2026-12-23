@@ -16,6 +16,7 @@ A hosted checkout for online stores. Your buyers pay by card, Apple Pay or Googl
 | WooCommerce | [caravel-pay-woocommerce](https://github.com/caravelpay/caravel-pay-woocommerce) | Tested on a real install |
 | PrestaShop | [caravel-pay-prestashop](https://github.com/caravelpay/caravel-pay-prestashop) | Beta |
 | OpenCart 4 | [caravel-pay-opencart](https://github.com/caravelpay/caravel-pay-opencart) | Beta |
+| OpenCart 3 | [caravel-pay-opencart3](https://github.com/caravelpay/caravel-pay-opencart3) | Beta |
 | Magento 2, Adobe Commerce, Mage-OS | [caravel-pay-magento2](https://github.com/caravelpay/caravel-pay-magento2) | Beta |
 | Easy Digital Downloads | [caravel-pay-edd](https://github.com/caravelpay/caravel-pay-edd) | Beta |
 | WHMCS | [caravel-pay-whmcs](https://github.com/caravelpay/caravel-pay-whmcs) | Beta |
